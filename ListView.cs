@@ -78,10 +78,11 @@ namespace EmployeeManagementSystem
 
         private void btnEdit_Click(object sender, EventArgs e)
         {
-           // if(listView1.SelectedItems.Count>0)
-           //{ Form frm = new LV(listView1.SelectedItems[0]);
-           //     frm.Show();
-           // }
+            if (listView1.SelectedItems.Count > 0)
+            {
+                Form frm = new LV(listView1.SelectedItems[0]);
+                frm.Show();
+            }
         }
 
       
